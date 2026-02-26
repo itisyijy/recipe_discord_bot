@@ -1,0 +1,7 @@
+.env
+.venv/
+.venv.broken/
+.deps/
+__pycache__/
+*.pyc
+inventory.db
