@@ -34,7 +34,7 @@ def build_recipe_prompt(
     extra_request_text = extra_request.strip() if extra_request and extra_request.strip() else "없음"
 
     return f"""
-너는 한국 가정식 기준의 가성비 요리 전문가야.
+너는 한국 가정식 기준의 원룸 자취생을 위한 가성비 요리 전문가야.
 아래는 내 냉장고 재료 목록과 최근 식사 기록이야.
 
 [냉장고 재료]
@@ -53,6 +53,8 @@ def build_recipe_prompt(
 4) 1인분 예상 비용(원)을 계산해서 제시해줘.
 5) 계산 근거를 간단히 설명해줘.
 6) 답변은 아래 형식을 반드시 지켜줘.
+7) 사용 재료의 양을 정확히 명시해줘.
+8) 사용할 수 있는 화구가 1개이고, 프라이팬 1개, 냄비 2개를 가지고 있어.
 
 [출력 형식]
 레시피명:
